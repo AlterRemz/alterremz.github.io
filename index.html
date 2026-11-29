@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Coderem Profile</title>
   <meta name="description" content="Halaman profil dengan tema monochrome dan animasi Three.js" />
-  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <canvas id="scene"></canvas>
@@ -93,19 +93,34 @@
 
       <section class="content-grid single" id="works">
         <article class="panel">
-          <h2 class="section-title">Experience</h2>
+          <h2 class="section-title">Projects</h2>
           <ul class="timeline">
             <li>
-              <strong>Senior Creative Developer</strong>
-              <span>2023 — Present</span>
+              <div class="project-info">
+                <strong>Digital Goods Tracker — Financial Tracker & Discord Bot</strong>
+                <span>FastAPI • PostgreSQL (Supabase) • discord.py</span>
+              </div>
+              <a href="https://github.com/AlterRemz/digital-goods-tracker.git" class="repo-link" target="_blank" rel="noreferrer">
+                Repository ↗
+              </a>
             </li>
             <li>
-              <strong>Visual Designer</strong>
-              <span>2020 — 2023</span>
+              <div class="project-info">
+                <strong>Hydro-Logic Backend — Smart Irrigation Decision Support</strong>
+                <span>FastAPI • SQLAlchemy • SQLite</span>
+              </div>
+              <a href="https://github.com/AlterRemz/hydrologic-backend.git" class="repo-link" target="_blank" rel="noreferrer">
+                Repository ↗
+              </a>
             </li>
             <li>
-              <strong>UI/UX Freelancer</strong>
-              <span>2018 — 2020</span>
+              <div class="project-info">
+                <strong>UMKM Inventory Api</strong>
+                <span>Python • FastAPI • Pydantic • SQLite</span>
+              </div>
+              <a href="https://github.com/AlterRemz/umkm-inventory-api.git" class="repo-link" target="_blank" rel="noreferrer">
+                Repository ↗
+              </a>
             </li>
           </ul>
         </article>
@@ -116,6 +131,6 @@
   </div>
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="JS/script.js"></script>
+  <script src="js/script.js"></script>
 </body>
 </html>
